@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="google" content="notranslate">
+  <title>Malatya Yöresel Yemekleri</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Satisfy:wght@400&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header fixed-top">
+
+    
+
+    <div class="branding d-flex align-items-cente">
+
+      <div class="container position-relative d-flex align-items-center justify-content-between">
+        <a href="index.html" class="logo d-flex align-items-center">
+          
+          <h1 class="sitename">Malatya Yöresel Yemekler</h1>
+        </a>
+
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="#hero" class="active">Anasayfa</a></li>
+            <li><a href="#about">Neyi Meşhur</a></li>
+            <li><a href="#menu">Yemek Rehberi</a></li>
+            <li><a href="#specials" onclick="scrollToSpecials(event)">Yöresel Yemekler</a></li>
+            <li><a href="tarifler.html">Tarifler</a></li>
+            
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+
+      </div>
+
+    </div>
+
+  </header>
+
+  <main class="main">
+
+    
+    <section id="hero" class="hero section dark-background-2">
+
+      <div id="hero-carousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+
+        <div class="carousel-item active text-center">
+          <img src="assets/img/hero-carousel/malatya-yöresel-yemekler.jpg" alt="">
+          <div class="carousel-container">
+            <h2>Malatya Yöresel Yemekler </h2>
+            <h2>Tarihten Tabağa , Lezzetten Kültüre , Malatya’nın Kalbinden Sofranıza !</h2>
+            <div>
+              <a href="#menu" class="btn-get-started">Yemek Rehberi</a>
+              <a href="tarifler.html" class="btn-get-started">Tarifler</a>
+            </div>
+          </div>
+        </div>
+		<!-- End Carousel Item -->
+
+        <div class="carousel-item text-center">
+          <img src="assets/img/hero-carousel/malatya-mutfagi-4.jpg" alt="">
+          <div class="carousel-container">
+            <h2>Malatya Yöresel Yemekler</h2>
+            <h2>Gelenekten Gelen Lezzet </br>Doğudan Yükselen Kültür </h2>
+            <div>
+              <a href="#menu" class="btn-get-started">Yemek Rehberi</a>
+              <a href="tarifler.html" class="btn-get-started">Tarifler</a>
+            </div>
+          </div>
+        </div>
+		<!-- End Carousel Item -->
+
+        <div class="carousel-item text-center">
+          <img src="assets/img/hero-carousel/malatya-yöresel-yemekler-2.jpg" alt="">
+          <div class="carousel-container">
+            <h2>Malatya Yöresel Yemekler</h2>
+            <h2>Kayısıyla Tatlan, Tarhanasıyla Isın, Malatya’yla Yaşa!</h2>
+            <div>
+              <a href="#menu" class="btn-get-started">Yemek Rehberi</a>
+              <a href="tarifler.html" class="btn-get-started">Tarifler</a>
+            </div>
+          </div>
+        </div>
+		<!-- End Carousel Item -->
+
+        <a class="carousel-control-prev" href="#hero-carousel" role="button" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon bi bi-chevron-left" aria-hidden="true"></span>
+        </a>
+
+        <a class="carousel-control-next" href="#hero-carousel" role="button" data-bs-slide="next">
+          <span class="carousel-control-next-icon bi bi-chevron-right" aria-hidden="true"></span>
+        </a>
+
+        <ol class="carousel-indicators"></ol>
+
+      </div>
+
+    </section>
+	<!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section light-background">
+
+      <div class="container">
+
+        <div class="row gy-4">
+          <div class="col-lg-6 position-relative align-self-start" data-aos="fade-up" data-aos-delay="100">
+            <img src="assets/img/malatya-yemekleri.png" class="img-fluid" alt="">
+            <a href="assets/video/malatyanin-neyi-meshur.mp4" class="glightbox pulsating-play-btn" data-type="video" data-source="local"></a>
+
+          </div>
+          <div class="col-lg-6 content" data-aos="fade-up" data-aos-delay="200">
+            <h3 style="text-align:center"></br> Malatya’nın En Meşhur Yemekleri Nelerdir?</h3>
+            <p class="fst-italic">
+			  Malatya mutfağı, zengin ve köklü yemek kültürüyle dikkat çeker. Özellikle etli ve yoğurtlu yemekleriyle öne çıkar.
+			</p>
+			<ul>
+			  <li><i class="bi bi-check2-all"></i> <span><strong>Kağıt Kebabı:</strong> Kuzu etinin domates ve biberle yağlı kağıtta fırınlanarak pişirildiği,
+			  yumuşacık ve aromalı bir kebap türüdür.</span></li>
+			  <li><i class="bi bi-check2-all"></i> <span><strong>Analı Kızlı:</strong> İçli ve içsiz köftelerin nohut ve et suyuyla birleştiği geleneksel 
+			  bir Malatya yemeğidir.</span></li>
+			  <li><i class="bi bi-check2-all"></i> <span><strong>Sırın:</strong> Sac yufkalarının sarımsaklı yoğurt ve kızgın tereyağıyla buluştuğu, 
+			  yöreye özgü pratik ve lezzetli bir yemektir.</span></li>
+			</ul>
+			<p>
+			  Malatya mutfağı, sadece birkaç yemekle sınırlı kalmayıp oldukça zengin bir çeşitliliğe sahiptir. Etli yemeklerin yanı sıra kayısıyla yapılan 
+			  tatlı-tuzlu tarifler, yoğurtlu çorbalar, bulgurlu köfteler ve yaprak sarmalarıyla dikkat çeker. Geleneksel yöntemlerle hazırlanan bu lezzetler,
+			  Malatya'nın kültürel mirasını yansıtır.
+			</p>
+
+
+
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+	<!-- /About Section -->
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="why-us section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        
+        <div><span>Üç Ana Başlıkta</span> <span class="description-title">Malatya Mutfak Kültürü</span></div>
+      </div>
+	  <!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="card-item">
+              <span>1</span>
+              <h4><a href="javascript:void(0)" class="stretched-link">Et ve Bulgur Temelli Ana Yemekler</a></h4>
+              <p style="font-weight: bold;">
+			  Bu gruptaki yemekler Malatya mutfağının temelini oluşturur.
+			  Kuzu eti ve bulgur sıkça kullanılır. Doyurucudur ve genellikle ana öğünlerde tercih edilir.
+			</p>
+
+			<p><strong>Öne çıkan yemekler:</strong></p>
+			<ul style="font-weight: bold;">
+			  <li><strong>Kağıt Kebabı:</strong> Yağlı kağıtta fırında pişirilen kuzu etinden oluşur.</li>
+			  <li><strong>Analı Kızlı:</strong> Hem içli hem içsiz köftelerin bir arada sunulduğu et suyu bazlı bir yemektir.</li>
+			  <li><strong>Tiritli Köfte:</strong> Bayat ekmek, köfte ve et suyuyla yapılan geleneksel bir lezzettir.</li>
+			</ul>
+
+            </div>
+          </div>
+		  <!-- Card Item -->
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="card-item">
+              <span>2</span>
+              <h4><a href="javascript:void(0)" class="stretched-link">Yoğurtlu Yemekler ve Hamur İşleri</a></h4>
+              <p style="font-weight: bold;">
+				  Bu başlık altında, yoğurtla yapılan soğuk/ılık yemekler ve sacda 
+				  pişen ekmekler ile yufkalar yer alır. Genellikle pratik ama doyurucu yemeklerdir.
+				</p>
+					</br>
+				<p><strong>Öne çıkan yemekler:</strong></p>
+				<ul style="font-weight: bold;">
+				  <li><strong>Sırın:</strong> Sacda pişmiş yufkanın sarımsaklı yoğurt ve tereyağıyla birleştiği yöresel bir yemektir.</li>
+				  <li><strong>Gırık Aşı:</strong> Dövme buğdayla yapılan, yoğurtla karıştırılarak soğuk servis edilen bir yaz çorbasıdır.</li>
+				  <li><strong>Katmer:</strong> Sacda pişen ve genellikle tereyağlı ya da cevizli yapılan bir tür hamur işidir.</li>
+				</ul>
+
+            </div>
+          </div>
+		  <!-- Card Item -->
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="card-item">
+              <span>3</span>
+              <h4><a href="javascript:void(0)" class="stretched-link">Meyve Tabanlı Yemekler ve Tatlılar</a></h4>
+              <p style="font-weight: bold;">
+				  Malatya’nın dünyaca ünlü kayısısı başta olmak üzere meyveler, hem tatlı hem de ana yemeklerde değerlendirilir. 
+				  Bu başlık altında özgün ve Malatya’ya özgü lezzetler yer alır.
+				</p>
+
+				<p><strong>Öne çıkan yemekler:</strong></p>
+				<ul style="font-weight: bold;">
+				  <li><strong>Etli Kayısı Yemeği:</strong> Kuru kayısı ile kuzu etinin bir arada pişirildiği tatlı-tuzlu lezzetli bir yemektir.</li>
+				  <li><strong>Kayısı Tatlısı (Dolması):</strong> Cevizli içle doldurulmuş kayısıların şerbetle tatlandırılmasıyla yapılır.</li>
+				  <li><strong>Pestil ve Köme:</strong> Kayısı veya üzümle yapılan, cevizle zenginleştirilen doğal atıştırmalıklardır.</li>
+				</ul>
+
+            </div>
+          </div>
+		  <!-- Card Item -->
+
+        </div>
+
+      </div>
+
+    </section>
+	<!-- /Why Us Section -->
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        
+        <div><span>Malatya Yöresel</span> <span class="description-title">Yemek Rehberi</span></div>
+      </div><!-- End Section Title -->
+
+      <div class="container isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+        <div class="row" data-aos="fade-up" data-aos-delay="100">
+          <div class="col-lg-12 d-flex justify-content-center">
+            <ul class="menu-filters isotope-filters">
+              <li data-filter="*" class="filter-active">Tüm Yemekler</li>
+              <li data-filter=".filter-starters">Yöresel Yemekler</li>
+              <li data-filter=".filter-corba">Çorbalar</li>
+			  <li data-filter=".filter-sweets">Tatlılar</li>
+              <li data-filter=".filter-specialty">Yöresel</li>
+            </ul>
+          </div>
+        </div>
+		<!-- Menu Filters -->
+
+        <div class="row isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+          <div class="col-lg-6 menu-item isotope-item filter-starters">
+            <img src="assets/img/malatya-kagit-kebabi.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="tarifler.html#tarif-1">Kağıt Kebabı</a><span></span>
+            </div>
+            <div class="menu-ingredients">
+                Malzeme: Kuzu eti, domates, biber, baharatlar </br>Yağlı kağıda sarılarak fırında pişirilir. Et çok yumuşak ve aromalı olur. Genellikle pilavla birlikte servis edilir.
+
+            </div>
+          </div>
+		  <!-- Menu Item -->
+		  <div class="col-lg-6 menu-item isotope-item filter-sweets">
+			  <img src="assets/img/kayisi-doneri.jpg" class="menu-img" alt="Fındıklı Kayısı Döneri">
+			  <div class="menu-content">
+				<a href="tarifler.html#tarif-21">Fındıklı Kayısı Döneri</a><span></span>
+			  </div>
+			  <div class="menu-ingredients">
+				Malzeme: Malatya kayısısı, fındık, baharatlar, kuru meyveler<br>
+				Özellik: Malatya kayısısının kaynatılıp ezilmesiyle elde edilen karışım, özel kovada iki gün dinlendirilir.
+				İçine fındık, baharat ve kuru meyveler eklenerek hazırlanan bu tatlı, yöresel ve eşsiz bir lezzet sunar.
+			  </div>
+			</div>
+			<!-- Menu Item -->
+
+          <div class="col-lg-6 menu-item isotope-item filter-starters">
+            <img src="assets/img/anali-kizli.png" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="tarifler.html#tarif-3">Analı Kızlı</a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              Malzeme: İçli köfte (analı) ve küçük köfteler (kızlı), nohut, et suyu</br>
+			  Hem içli hem içsiz köftelerin aynı yemekte buluştuğu geleneksel bir çorba/yemek türüdür.
+            </div>
+          </div>
+		  <!-- Menu Item -->
+		  
+		  <div class="col-lg-6 menu-item isotope-item filter-corba">
+			  <img src="assets/img/malatya-tarhanasi.jpg" class="menu-img" alt="Malatya Usulü Tarhana (Darhane) Çorbası">
+			  <div class="menu-content">
+				<a href="tarifler.html#tarif-10">Malatya Usulü Tarhana (Darhane) Çorbası</a><span></span>
+			  </div>
+			  <div class="menu-ingredients">
+				Malzeme: Kurutulmuş tarhana, yoğurt, nane, tereyağı, nohut<br>
+				Özellik: Ekşimsi tadıyla bilinen, kış aylarında sıkça tüketilen geleneksel bir Malatya çorbasıdır.
+			  </div>
+			</div>
+			<!-- Menu Item -->
+
+
+          <div class="col-lg-6 menu-item isotope-item filter-starters">
+            <img src="assets/img/sirin-malatya.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="tarifler.html#tarif-4">Sırın (Sırın Aşı)</a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              Malzeme: Yufka ekmeği, sarımsaklı yoğurt, tereyağı</br>
+			  Yufkalar sıcak suyla ıslatılır, üzerine sarımsaklı yoğurt ve kızdırılmış tereyağı dökülür. 
+			  Pratik ama çok lezzetlidir.
+            </div>
+          </div>
+		  <!-- Menu Item -->
+		  <div class="col-lg-6 menu-item isotope-item filter-sweets">
+            <img src="assets/img/İrmik-Helvası.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="tarifler.html#tarif-19">İrmik Helvası ve Cevizli Tatlılar</a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              Yörede ceviz bol kullanılır. Cevizli kömbe, tatlı börek ve baklava çeşitleri öne çıkar.
+            </div>
+          </div>
+
+          <div class="col-lg-6 menu-item isotope-item filter-starters">
+            <img src="assets/img/Köfte-Çeşitleri.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="tarifler.html#tarif-6"> Köfte Çeşitleri</a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              Malatya’da birçok çeşit köfte yapılır :</br>
+			  İçli Köfte : İnce bulgurla hazırlanan dış kabuğun içine kıymalı harç konur.</br>
+			  Ağın Köftesi : Nohutla yapılan özgün bir köfte türüdür.</br>
+			  Tiritli Köfte : Ekmek ve köfteyle yapılan sulu bir yemektir.
+            </div>
+          </div>
+		  <!-- Menu Item -->
+
+          <div class="col-lg-6 menu-item isotope-item filter-starters">
+            <img src="assets/img/kiraz-yapragi-sarmasi.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="tarifler.html#tarif-2">Kiraz Yaprağı Sarması (Yaprak Sarması)</a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              Malzeme: Taze kiraz yaprağı, bulgur, soğan, salça</br>
+			  Özellik: Asma yaprağı yerine kiraz yaprağı kullanılır. Ekşimsi aromasıyla ayırt edicidir.
+            </div>
+          </div>
+		  
+		  <div class="col-lg-6 menu-item isotope-item filter-corba">
+			  <img src="assets/img/soguk-ayran-asi-corbasi.jpg" class="menu-img" alt="Malatya Usulü Ayranlı Çorba (Ayran Aşı)">
+			  <div class="menu-content">
+				<a href="tarifler.html#tarif-15">Malatya Usulü Ayranlı Çorba (Ayran Aşı)</a><span></span>
+			  </div>
+			  <div class="menu-ingredients">
+				Malzeme: Haşlanmış buğday (yarma), yoğurt, su, nane, isteğe bağlı nohut<br>
+				Özellik: Yaz aylarında soğuk servis edilen, ferahlatıcı ve besleyici yöresel bir çorbadır.
+			  </div>
+			</div>
+			<!-- Menu Item -->
+
+		   <div class="col-lg-6 menu-item isotope-item filter-sweets">
+            <img src="assets/img/Kayısılı-Tatlılar.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="tarifler.html#tarif-18">Kayısılı Tatlılar</a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              Özellik: Kuru kayısı ile yapılan komposto, hoşaf ve tatlılar Malatya’da yaygındır. 
+			  Özellikle kayısı dolması özel günlerde yapılır.
+            </div>
+          </div>
+		  <!-- Menu Item -->
+
+          <div class="col-lg-6 menu-item isotope-item filter-starters">
+            <img src="assets/img/kayisili-et-yemegi.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="tarifler.html#tarif-17">Kayısı Yemeği (Etli Kayısı Yemeği)</a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              Malzeme: Kuru kayısı, et, badem</br>
+			  Özellik: Soğuk olarak servis edilen yoğurtlu bir çorba türüdür.
+			  Yazın serinletici olarak tercih edilir.
+            </div>
+          </div>
+		  <!-- Menu Item -->
+
+          <div class="col-lg-6 menu-item isotope-item filter-starters">
+            <img src="assets/img/girik-2.jpg" class="menu-img" alt="">
+            <div class="menu-content">
+              <a href="tarifler.html#tarif-5">Gırık (Gırık Aşı)</a><span></span>
+            </div>
+            <div class="menu-ingredients">
+              Malzeme: Yarma (dövme), yoğurt, nane</br>
+			  Özellik: Soğuk olarak servis edilen yoğurtlu bir çorba türüdür. 
+			  Yazın serinletici olarak tercih edilir.
+            </div>
+          </div>
+		  <!-- Menu Item -->
+		  
+		  <div class="col-lg-6 menu-item isotope-item filter-sweets">
+			  <img src="assets/img/hosaf.jpg" class="menu-img" alt="Malatya Usulü Hoşaf">
+			  <div class="menu-content">
+				<a href="tarifler.html#tarif-20">Malatya Usulü Hoşaf</a><span></span>
+			  </div>
+			  <div class="menu-ingredients">
+				Malzeme: Kuru kayısı, kuru üzüm, karanfil, su, şeker<br>
+				Özellik: Malatya’nın kuru meyveleriyle hazırlanan hoşaf, özellikle iftar sofralarında serinletici ve sindirimi kolaylaştırıcı bir içecek olarak sunulur. Soğuk servis edilir.
+			  </div>
+			</div>
+			<!-- Menu Item -->
+        </div>
+		<!-- Menu Container -->
+
+      </div>
+
+    </section>
+	<!-- /Menu Section -->
+	
+	
+<footer id="footer" class="footer dark-background-1 py-4">
+  <div class="container text-center">
+    <h3 class="text-white footer-yazi">
+      Yöresel yemeklerimizin, böreklerimizin ve çorbalarımızın detaylı yapımını 
+      <a href="tarifler.html">Tarifler</a> sayfamızda bulabilirsiniz.
+    </h3>
+  </div>
+</footer>
+
+
+    <!-- Specials Section -->
+    <section id="specials" class="specials section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        
+        <div><span>Malatya’nın</span> <span class="description-title">Yöresel Yemekleri</span></div>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+          <div class="col-lg-3">
+            <ul class="nav nav-tabs flex-column">
+              <li class="nav-item">
+                <a class="nav-link active show" data-bs-toggle="tab" href="#specials-tab-1">Kağıt Kebabı</a>
+              </li>
+			  <li class="nav-item">
+    <a class="nav-link" data-bs-toggle="tab" href="#specials-tab-5">Etli Kayısı Yemeği</a>
+  </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#specials-tab-2">Analı Kızlı</a>
+              </li>
+			  
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#specials-tab-3">Sırın</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#specials-tab-4">Kiraz Yaprağı Sarması</a>
+              </li>
+              
+            </ul>
+          </div>
+          <div class="col-lg-9 mt-4 mt-lg-0">
+            <div class="tab-content">
+              <div class="tab-pane active show" id="specials-tab-1">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3> Kağıt Kebabı</h3>
+                    <p class="fst-italic">Malzemeler: Kuzu eti, domates, yeşil biber, sarımsak, tuz, karabiber, pul biber, yağlı kağıt</p>
+                    <p>Özelliği: Et, doğranmış sebzelerle birlikte yağlı kağıda sarılır ve fırında kendi buharıyla pişirilir. Çok yumuşak ve aromatik bir et yemeğidir.</br>
+					Yapılışı:</br>
+					1.Kuzu eti kuşbaşı doğranır.</br>
+					2.Domates, biber ve sarımsaklar eklenerek baharatlarla harmanlanır.</br>
+					3.Karışım yağlı kağıda sarılır, fırında yaklaşık 1 saat pişirilir.</br>
+					4.Pilav eşliğinde servis edilir.
+					</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/malatya-kagit-kebabi.jpg" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="specials-tab-2">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Analı Kızlı</h3>
+                    <p class="fst-italic">Malzemeler: İnce bulgur, irmik, kıyma, nohut, salça, yoğurt (isteğe bağlı), baharatlar</p>
+                    <p>Özelliği: Hem içli köfteler (analı) hem içsiz küçük köfteler (kızlı) bir arada, 
+					sulu bir yemekte yer alır.</br>
+					Yapılışı:</br>
+					1.İçli köfteler iç harçla hazırlanır, dışı bulgurla kaplanır.</br>
+					2.Küçük küçük içsiz köfteler yoğrulur.</br>
+					3.Nohut, salça ve köfteler et suyunda birlikte pişirilir.</br>
+					4.Serviste yoğurt ilave edilebilir.</br>
+					</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/anali-kizli.png" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="specials-tab-3">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Sırın</h3>
+                    <p class="fst-italic">Malzemeler: Yufka ekmeği (sac ekmeği), sarımsaklı yoğurt, tereyağı, nane</p>
+                    <p>Özelliği: Sacda pişmiş yufkalar, yoğurt ve kızgın tereyağ ile sunulur.</br> 
+					Pratik ama çok sevilen bir yemektir.</br>
+					Yapılışı:</br>
+					1.Yufkalar rulo şeklinde sarılıp kesilir.</br>
+					2.Tabakta sıcak suyla hafif yumuşatılır.</br>
+					3.Üzerine sarımsaklı yoğurt dökülür.</br>
+					4.Kızgın tereyağı ve nane ile servis edilir.
+					</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/sırın.jpg" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="specials-tab-4">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Kiraz Yaprağı Sarması</h3>
+                    <p class="fst-italic">Malzemeler: Taze kiraz yaprağı, ince bulgur, soğan, salça, baharatlar</p>
+                    <p>Özelliği: Asma yaprağı yerine kiraz yaprağı kullanılır.
+					Ekşi-tatlı dengesiyle özgün bir aroması vardır.</br>
+					Yapılışı:</br>
+					1.İç harç ince bulgur, soğan, salça ve baharatla hazırlanır.</br>
+					2.Kiraz yaprakları haşlanır.</br>
+					3.Harç yapraklara sarılarak tencereye dizilir</br>
+					4.Üzerine su ve biraz yağ eklenip pişirilir.</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/kiraz-yapragi-sarmasi.jpg" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="specials-tab-5">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Etli Kayısı Yemeği</h3>
+                    <p class="fst-italic">Malzemeler: Kuru kayısı, kuzu eti, soğan, badem, karabiber, tereyağı</p>
+                    <p>Özelliği: Tatlı ve tuzlu lezzetlerin bir araya geldiği Malatya’ya özgü nadir yemeklerden biridir. 
+					Düğünlerde sıkça yapılır.</br>
+					Yapılışı:</br>
+					1.Kuru kayısılar ılık suda bekletilir.</br>
+					2.Etler kavrulup, soğan ve baharatlarla pişirilir.</br>
+					3.Kayısılar yemeğe eklenir, bademle süslenir.</br>
+					4.Kısık ateşte tatların birbirine karışması sağlanır.</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/kayisili-et-yemegi.jpg" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+	<!-- /Specials Section -->
+
+
+  
+
+    
+
+   
+
+  </main>
+
+  <footer id="footer" class="footer dark-background-1">
+
+    
+
+        <div class="col-lg-3 col-md-6 mx-auto text-center">
+		  <h4>Sosyal Ağlarımız .(Yakın bir zamanda eklenecek.)</h4>
+		  <div class="social-links d-flex justify-content-center">
+			<a href="javascript:void(0)" class="twitter"><i class="bi bi-twitter-x"></i></a>
+			<a href="javascript:void(0)" class="facebook"><i class="bi bi-facebook"></i></a>
+			<a href="javascript:void(0)" class="instagram"><i class="bi bi-instagram"></i></a>
+			<a href="javascript:void(0)" class="linkedin"><i class="bi bi-linkedin"></i></a>
+		  </div>
+		</div>
+
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p><span></span>Bilgi İşlem Dairesi Başkanlığı tarafından ❤️ ile yapılmıştır <strong class="px-1 sitename"></strong> <span></span></p>
+      <div class="credits">
+        
+        <a href="https://www.malatya.bel.tr/" target="_blank">Malatya Büyükşehir Belediyesi</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
